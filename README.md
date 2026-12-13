@@ -1,5 +1,3 @@
-# Resource-Allocation-Simulator
-
 # Resource Allocation Simulator
 
 A Python-based application for simulating resource allocation in operating systems using the Banker's Algorithm.
